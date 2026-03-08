@@ -1,4 +1,4 @@
-# AI Monitoring System (Sentinel)
+# AI Monitoring and Alerting System (Sentinel)
 
 Intelligent surveillance system with person tracking and ML-powered gesture detection.
 
