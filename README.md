@@ -3,7 +3,7 @@
 Intelligent surveillance system with person tracking and ML-powered gesture detection.
 
 ## Quick Start
-1. `cd /Users/hemanthchowdary/mv/ai-monitoring-system`
+1. `cd /Users/hemanthchowdary/mv/ai-monitoring-and-alerting-system`
 2. `python app.py`
 3. Open http://127.0.0.1:5001
 
